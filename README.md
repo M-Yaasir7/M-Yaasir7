@@ -1,4 +1,4 @@
-# Hey, I'm Yasir 🕷️
+# Hey, I'm Yasir
 
 ### Beginner Developer • Learning Git & Programming • Cyber-curious
 
