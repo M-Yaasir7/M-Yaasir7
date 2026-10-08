@@ -1,26 +1,26 @@
-# Hey, I'm Yasir
+# Yasir
 
-### Beginner Developer • Learning Git & Programming • Cyber-curious
+### Computer Applications Student | Programming | Linux | Networking | Cybersecurity
 
-I'm just starting my coding journey — learning a little every day.  
-Right now I'm focused on understanding **Git, GitHub, Linux**, and the basics of **Python & JavaScript**.
+I'm Yasir, a Computer Applications student building my foundations in programming, Linux, networking, and cybersecurity through hands-on practice, labs, problem solving, and small projects.
 
-I like:
-- Coding simple practice projects  
-- Learning how the code works  
-- Cybersecurity basics  
-- Improving one step at a time  
+### What I'm Learning
 
----
+C++ • Python • Linux • Networking • Git • GitHub • Cybersecurity
 
-## 🌱 What I'm Learning Right Now
-- Git & GitHub  
-- Terminal basics  
-- Python fundamentals  
-- Simple JavaScript  
-- Intro to cybersecurity
+### Current Focus
 
----
+C++ fundamentals and problem solving, Linux and command-line skills, networking fundamentals and practical cybersecurity with a focus on SOC, web security, and defensive security.
 
+### Interests
 
-> “Every master was once a beginner.”  
+Security Operations (SOC) • Network Security • Web Security • Linux • Open Source • Programming
+
+### Learning
+
+```text
+Programming → C++ → Python → Problem Solving
+
+Networking → OSI → TCP/IP → DNS → HTTP → Ports → Packet Analysis
+
+Cybersecurity → SOC → Web Security → Blue Team → Security Labs
