@@ -61,6 +61,3 @@ Small programs I wrote to practice [conditions](https://github.com/M-Yaasir7/cpp
 
 ---
 
-<p align="center">
-  <sub><a href="https://github.com/M-Yaasir7?tab=repositories">All repositories</a> · Adapted from a <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">GitSkins template</a> by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a></sub>
-</p>
